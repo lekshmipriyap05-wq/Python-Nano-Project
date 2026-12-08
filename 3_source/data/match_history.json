@@ -1,0 +1,23 @@
+[
+    {
+        "date": "23-11-2026 14:43",
+        "player_score": 2,
+        "computer_score": 3,
+        "rounds_played": 5,
+        "result": "LOSS"
+    },
+    {
+        "date": "23-11-2026 15:25",
+        "player_score": 3,
+        "computer_score": 2,
+        "rounds_played": 5,
+        "result": "WIN"
+    },
+    {
+        "date": "23-11-2026 15:35",
+        "player_score": 0,
+        "computer_score": 3,
+        "rounds_played": 3,
+        "result": "LOSS"
+    }
+]
